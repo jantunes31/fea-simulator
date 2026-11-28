@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Scutum">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a5a8c"/>
+      <stop offset="100%" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <linearGradient id="scutum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5c0000"/>
+      <stop offset="22%" stop-color="#8e0000"/>
+      <stop offset="50%" stop-color="#c62828"/>
+      <stop offset="78%" stop-color="#8e0000"/>
+      <stop offset="100%" stop-color="#5c0000"/>
+    </linearGradient>
+    <radialGradient id="boss" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0%" stop-color="#fff3b0"/>
+      <stop offset="45%" stop-color="#ffd54f"/>
+      <stop offset="100%" stop-color="#a8841c"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="64" fill="url(#bg)"/>
+  <!-- single curved legionary scutum -->
+  <path d="M136 92 Q256 62 376 92 Q392 256 376 420 Q256 450 136 420 Q120 256 136 92 Z" fill="url(#scutum)" stroke="#ffd54f" stroke-width="12" stroke-linejoin="round"/>
+  <!-- spina (vertical rib) and horizontal bar -->
+  <path d="M256 92 L256 420" stroke="#ffd54f" stroke-width="14"/>
+  <path d="M140 256 L372 256" stroke="#ffd54f" stroke-width="10"/>
+  <!-- wings / thunderbolt motif -->
+  <g fill="none" stroke="#ffd54f" stroke-width="7" stroke-linecap="round">
+    <path d="M176 150 Q216 170 230 210"/><path d="M336 150 Q296 170 282 210"/>
+    <path d="M176 362 Q216 342 230 302"/><path d="M336 362 Q296 342 282 302"/>
+  </g>
+  <!-- umbo (boss) -->
+  <circle cx="256" cy="256" r="46" fill="url(#boss)" stroke="#7a5c10" stroke-width="6"/>
+  <circle cx="256" cy="256" r="14" fill="#fff3b0" opacity="0.8"/>
+</svg>

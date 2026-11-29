@@ -1,0 +1,22 @@
+/* TestudoDigits — a modified subset of Inter 4.1 (SIL OFL 1.1, see OFL-Inter.txt).
+   Reserved name "Inter" is not used. Digits are Inter's tabular lining figures
+   with a slashed zero, so 0/O and 1/I stay distinct without depending on
+   font-feature-settings (which SVG text may ignore).
+   unicode-range is digits and numeric punctuation only; letters stay in Marcellus
+   (so the "e" in 1.66e+03 is still Marcellus). */
+@font-face {
+  font-family: 'TestudoDigits';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('TestudoDigits-Regular.woff2') format('woff2');
+  unicode-range: U+0025, U+002B-002E, U+0030-0039, U+00B0-00B3, U+00B9, U+00D7, U+2212;
+}
+@font-face {
+  font-family: 'TestudoDigits';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('TestudoDigits-Bold.woff2') format('woff2');
+  unicode-range: U+0025, U+002B-002E, U+0030-0039, U+00B0-00B3, U+00B9, U+00D7, U+2212;
+}

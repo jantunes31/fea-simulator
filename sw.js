@@ -18,6 +18,15 @@ self.addEventListener('install', (event) => {
       './favicon.ico',
       './occt-import-js.wasm',
       './occt-import-js.js',
+      './fonts/testudo-digits.css',
+      './fonts/TestudoDigits-Regular.woff2',
+      './fonts/TestudoDigits-Bold.woff2',
+      './fonts/OFL-Inter.txt',
+      './fonts/marcellus.css',
+      './fonts/marcellus-latin-400-normal.woff2',
+      './fonts/marcellus-latin-ext-400-normal.woff2',
+      './fonts/Marcellus-Regular.ttf',
+      './fonts/OFL.txt',
     ].map((p) => new URL(p, BASE).href)
     await cache.addAll(shell).catch(() => {})
     self.skipWaiting()
@@ -76,7 +85,7 @@ self.addEventListener('fetch', (event) => {
 
   // Network-first for HTML navigations; cache-first for assets/wasm
   const isNav = req.mode === 'navigate' || (req.headers.get('accept') || '').includes('text/html')
-  const isAsset = /\.(m?js|css|wasm|png|jpg|svg|woff2?)(\?|$)/i.test(url.pathname)
+  const isAsset = /\.(m?js|css|wasm|png|jpg|svg|woff2?|ttf|otf)(\?|$)/i.test(url.pathname)
 
   if (isNav) {
     event.respondWith((async () => {

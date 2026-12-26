@@ -1,5 +1,5 @@
 /* JANTVS Testudo service worker — caches app shell + wasm for offline use */
-const CACHE = 'jantvs-testudo-v44'
+const CACHE = 'jantvs-testudo-v45'
 const BASE = self.registration.scope
 
 self.addEventListener('install', (event) => {
@@ -11,7 +11,7 @@ self.addEventListener('install', (event) => {
       './manifest.json',
       './icons/icon-192.png',
       './icons/icon-512.png',
-      './icons/testudo.svg',
+      './icons/firmitas.svg',
       './icons/icon-maskable-192.png',
       './icons/icon-maskable-512.png',
       './apple-touch-icon.png',

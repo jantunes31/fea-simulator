@@ -1,34 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Scutum">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="JANTVS Fornax">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#3a5a8c"/>
-      <stop offset="100%" stop-color="#1e3a5f"/>
+      <stop offset="0%" stop-color="#9b1b24"/>
+      <stop offset="55%" stop-color="#7a0e16"/>
+      <stop offset="100%" stop-color="#4e070c"/>
     </linearGradient>
-    <linearGradient id="scutum" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#5c0000"/>
-      <stop offset="22%" stop-color="#8e0000"/>
-      <stop offset="50%" stop-color="#c62828"/>
-      <stop offset="78%" stop-color="#8e0000"/>
-      <stop offset="100%" stop-color="#5c0000"/>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6e2a2"/>
+      <stop offset="45%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#9a7420"/>
     </linearGradient>
-    <radialGradient id="boss" cx="0.4" cy="0.35" r="0.7">
-      <stop offset="0%" stop-color="#fff3b0"/>
-      <stop offset="45%" stop-color="#ffd54f"/>
-      <stop offset="100%" stop-color="#a8841c"/>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3e6c8"/>
+      <stop offset="100%" stop-color="#d7c09a"/>
+    </linearGradient>
+    <radialGradient id="flame" cx="0.5" cy="0.7" r="0.7">
+      <stop offset="0%" stop-color="#fff4c2"/>
+      <stop offset="45%" stop-color="#f0c14b"/>
+      <stop offset="100%" stop-color="#c47a12"/>
     </radialGradient>
   </defs>
-  <rect width="512" height="512" rx="64" fill="url(#bg)"/>
-  <!-- single curved legionary scutum -->
-  <path d="M136 92 Q256 62 376 92 Q392 256 376 420 Q256 450 136 420 Q120 256 136 92 Z" fill="url(#scutum)" stroke="#ffd54f" stroke-width="12" stroke-linejoin="round"/>
-  <!-- spina (vertical rib) and horizontal bar -->
-  <path d="M256 92 L256 420" stroke="#ffd54f" stroke-width="14"/>
-  <path d="M140 256 L372 256" stroke="#ffd54f" stroke-width="10"/>
-  <!-- wings / thunderbolt motif -->
-  <g fill="none" stroke="#ffd54f" stroke-width="7" stroke-linecap="round">
-    <path d="M176 150 Q216 170 230 210"/><path d="M336 150 Q296 170 282 210"/>
-    <path d="M176 362 Q216 342 230 302"/><path d="M336 362 Q296 342 282 302"/>
+  <rect width="512" height="512" rx="78" fill="url(#bg)"/>
+  <rect x="22" y="22" width="468" height="468" rx="62" fill="none" stroke="url(#gold)" stroke-width="14"/>
+  <rect x="40" y="40" width="432" height="432" rx="50" fill="none" stroke="#f6e2a2" stroke-width="3" opacity="0.55"/>
+  <!-- kiln body -->
+  <path d="M118 392 L118 250 Q118 118 256 96 Q394 118 394 250 L394 392 Z" fill="url(#stone)" stroke="#c9a227" stroke-width="10" stroke-linejoin="round"/>
+  <!-- dome cap -->
+  <path d="M150 214 Q256 78 362 214" fill="none" stroke="#8a6418" stroke-width="8"/>
+  <path d="M176 188 Q256 108 336 188" fill="none" stroke="#b0892e" stroke-width="5" opacity="0.8"/>
+  <!-- masonry -->
+  <g stroke="#b0892e" stroke-width="5" opacity="0.85" fill="none">
+    <path d="M128 250 H384"/>
+    <path d="M122 292 H390"/>
+    <path d="M120 334 H392"/>
+    <path d="M196 214 V250"/>
+    <path d="M316 214 V250"/>
+    <path d="M168 250 V292"/>
+    <path d="M256 250 V292"/>
+    <path d="M344 250 V292"/>
+    <path d="M210 292 V334"/>
+    <path d="M302 292 V334"/>
+    <path d="M176 334 V392"/>
+    <path d="M336 334 V392"/>
   </g>
-  <!-- umbo (boss) -->
-  <circle cx="256" cy="256" r="46" fill="url(#boss)" stroke="#7a5c10" stroke-width="6"/>
-  <circle cx="256" cy="256" r="14" fill="#fff3b0" opacity="0.8"/>
+  <!-- hearth arch -->
+  <path d="M176 392 L176 292 Q176 214 256 206 Q336 214 336 292 L336 392 Z" fill="#3a0608" stroke="#c9a227" stroke-width="8"/>
+  <!-- flame -->
+  <path d="M256 236 C286 276 292 300 274 328 C268 338 262 330 256 318 C250 336 236 342 228 326 C214 300 226 270 256 236 Z" fill="url(#flame)"/>
+  <path d="M256 268 C270 292 270 308 256 324 C244 308 244 292 256 268 Z" fill="#fff6d0"/>
+  <!-- base plinth -->
+  <rect x="96" y="388" width="320" height="28" rx="6" fill="url(#gold)" stroke="#7a5c10" stroke-width="4"/>
 </svg>

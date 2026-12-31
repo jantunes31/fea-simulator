@@ -1,5 +1,5 @@
 /* JANTVS Testudo service worker — caches app shell + wasm for offline use */
-const CACHE = 'jantvs-testudo-v48'
+const CACHE = 'jantvs-testudo-v49'
 const BASE = self.registration.scope
 
 self.addEventListener('install', (event) => {
